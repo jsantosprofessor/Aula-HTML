@@ -1,0 +1,273 @@
+/* Configuração geral e paleta com tema futurístico (Cyber/Neon) */
+body {
+    background-color: #05050a;
+    color: #e0e6ed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    transition: font-size 0.3s ease;
+}
+
+/* ESTILIZAÇÃO DA BARRA DE ACESSIBILIDADE WCAG */
+.barra-acessibilidade {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background: rgba(0, 240, 255, 0.1);
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.acessibilidade-titulo {
+    font-weight: bold;
+    color: #00f0ff;
+    font-size: 0.9rem;
+}
+
+.barra-acessibilidade button {
+    background-color: #161b22;
+    color: #00f0ff;
+    border: 1px solid #00f0ff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.barra-acessibilidade button:hover {
+    background-color: #00f0ff;
+    color: #05050a;
+}
+
+/* MODOS ESPECIAIS DE ACESSIBILIDADE (Acionados via JS) */
+
+/* 1. Modo Alto Contraste */
+body.alto-contraste {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+}
+
+body.alto-contraste .barra-acessibilidade {
+    background: #000000;
+    border: 2px solid #ffff00;
+}
+
+body.alto-contraste .cartao-frente,
+body.alto-contraste .cartao-verso {
+    background: #000000 !important;
+    border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste .overlay-cartao {
+    background: #000000 !important;
+}
+
+body.alto-contraste h1,
+body.alto-contraste h3,
+body.alto-contraste p {
+    color: #ffffff !important;
+}
+
+/* 2. Modo Aumento de Fonte Geral */
+body.fonte-grande {
+    font-size: 1.25rem !important;
+}
+
+body.fonte-grande .cartao-frente p,
+body.fonte-grande .cartao-verso p {
+    font-size: 1.15rem !important;
+}
+
+/* 3. Modo Escala de Cinza (Útil para daltônicos) */
+body.escala-cinza {
+    filter: grayscale(100%);
+}
+
+/* Estilização do cabeçalho */
+.secao-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.secao-titulo h1 {
+    color: #00f0ff;
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+    font-size: 2.2rem;
+}
+
+.secao-titulo p {
+    color: #8b9bb4;
+    font-size: 1.1rem;
+}
+
+/* Container principal usando Flexbox */
+.destaques-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Estrutura base do cartão e definição da perspectiva 3D */
+.cartao-viria {
+    background-color: transparent;
+    width: 320px;
+    height: 440px;
+    perspective: 1000px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    border: none;
+    outline: none;
+}
+
+.cartao-viria:focus-visible {
+    outline: 3px solid #00f0ff;
+    border-radius: 15px;
+}
+
+.cartao-conteudo {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.1);
+}
+
+.cartao-viria.girado .cartao-conteudo,
+.cartao-viria:hover .cartao-conteudo {
+    transform: rotateY(180deg);
+    box-shadow: 0 0 25px rgba(255, 0, 128, 0.3);
+}
+
+.cartao-frente,
+.cartao-verso {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.overlay-cartao {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 5, 10, 0.88);
+    z-index: 1;
+    border-radius: 15px;
+}
+
+.cartao-conteudo-interno {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 100%;
+}
+
+.cartao-imagem-interna {
+    width: 100%;
+    height: 130px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+}
+
+.cartao-imagem-interna img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.5s ease;
+}
+
+.cartao-viria:hover .cartao-imagem-interna img {
+    transform: scale(1.1);
+}
+
+.cartao-verso {
+    transform: rotateY(180deg);
+    border-color: rgba(255, 0, 128, 0.3);
+}
+
+.tag-mito {
+    background-color: rgba(255, 75, 75, 0.2);
+    color: #ff4b4b;
+    border: 1px solid #ff4b4b;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.tag-verdade {
+    background-color: rgba(0, 255, 128, 0.2);
+    color: #00ff80;
+    border: 1px solid #00ff80;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.dica-virar {
+    font-size: 0.8rem;
+    color: #00f0ff;
+    opacity: 0.8;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.cartao-frente h3 {
+    margin: 5px 0;
+    font-size: 1.2rem;
+    color: #00f0ff;
+}
+
+.cartao-verso h3 {
+    margin: 5px 0;
+    font-size: 1.2rem;
+    color: #00ff80;
+}
+
+.cartao-frente p,
+.cartao-verso p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #ffffff;
+    margin: 5px 0 0 0;
+}

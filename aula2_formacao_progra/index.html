@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de Fatos: O Futuro da IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE ACESSIBILIDADE WCAG -->
+    <div class="barra-acessibilidade" role="region" aria-label="Ferramentas de Acessibilidade">
+        <span class="acessibilidade-titulo">Acessibilidade:</span>
+        <button id="btn-contraste" aria-label="Alternar modo de alto contraste">Alto Contraste</button>
+        <button id="btn-fonte" aria-label="Aumentar o tamanho da fonte">Aumentar Fonte (+)</button>
+        <button id="btn-cinza" aria-label="Alternar modo escala de cinza">Escala de Cinza</button>
+        <button id="btn-reset" aria-label="Restaurar padrões de visualização">Restaurar Padrão</button>
+    </div>
+
+    <header class="secao-titulo">
+        <h1>Painel de Verificação: Mitos & Verdades da IA</h1>
+        <p>Passe o mouse, clique ou navegue por teclado para revelar a realidade.</p>
+    </header>
+
+    <main class="destaques-container">
+
+        <!-- Cartão 1: Robôs Autônomos -->
+        <div class="cartao-viria" tabindex="0" role="button" aria-pressed="false"
+            aria-label="Cartão sobre Robôs Autônomos. Pressione Enter para virar.">
+            <div class="cartao-conteudo">
+                <!-- Frente -->
+                <div class="cartao-frente"
+                    style="background-image: url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80');">
+                    <div class="overlay-cartao"></div>
+                    <div class="cartao-conteudo-interno">
+                        <div class="cartao-imagem-interna">
+                            <img src="https://images.unsplash.com/photo-1546776310-eef45dd6d63c?auto=format&fit=crop&w=400&q=80"
+                                alt="Braço robótico automatizado em laboratório.">
+                        </div>
+                        <div>
+                            <span class="tag-mito">MITO</span>
+                            <h3>Robôs Autônomos</h3>
+                            <p>"Robôs com IA já tomam todas as decisões sozinhos."</p>
+                        </div>
+                    </div>
+                    <span class="dica-virar" aria-hidden="true">Gire o cartão ↻</span>
+                </div>
+                <!-- Verso -->
+                <div class="cartao-verso"
+                    style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80');">
+                    <div class="overlay-cartao"></div>
+                    <div class="cartao-conteudo-interno">
+                        <div class="cartao-imagem-interna">
+                            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=80"
+                                alt="Engenheiro monitorando sistemas tecnológicos.">
+                        </div>
+                        <div>
+                            <span class="tag-verdade">VERDADE</span>
+                            <h3>A Realidade</h3>
+                            <p>A autonomia é limitada. A maioria opera sob supervisão humana direta para segurança.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cartão 2: Educação por IA -->
+        <div class="cartao-viria" tabindex="0" role="button" aria-pressed="false"
+            aria-label="Cartão sobre Educação por IA. Pressione Enter para virar.">
+            <div class="cartao-conteudo">
+                <!-- Frente -->
+                <div class="cartao-frente"
+                    style="background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80');">
+                    <div class="overlay-cartao"></div>
+                    <div class="cartao-conteudo-interno">
+                        <div class="cartao-imagem-interna">
+                            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=400&q=80"
+                                alt="Ambiente escolar moderno com estudantes.">
+                        </div>
+                        <div>
+                            <span class="tag-mito">MITO</span>
+                            <h3>Educação por IA</h3>
+                            <p>"A IA vai substituir totalmente os professores nas salas de aula."</p>
+                        </div>
+                    </div>
+                    <span class="dica-virar" aria-hidden="true">Gire o cartão ↻</span>
+                </div>
+                <!-- Verso -->
+                <div class="cartao-verso"
+                    style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80');">
+                    <div class="overlay-cartao"></div>
+                    <div class="cartao-conteudo-interno">
+                        <div class="cartao-imagem-interna">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=400&q=80"
+                                alt="Professor auxiliando aluno em ambiente colaborativo.">
+                        </div>
+                        <div>
+                            <span class="tag-verdade">VERDADE</span>
+                            <h3>A Realidade</h3>
+                            <p>A IA atua como ferramenta de apoio pedagógico. A mediação humana é insubstituível.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cartão 3: Deepfakes -->
+        <div class="cartao-viria" tabindex="0" role="button" aria-pressed="false"
+            aria-label="Cartão sobre Deepfakes. Pressione Enter para virar.">
+            <div class="cartao-conteudo">
+                <!-- Frente -->
+                <div class="cartao-frente"
+                    style="background-image: url('https://plus.unsplash.com/premium_photo-1708939061963-059d096aa7d0?q=80&w=2070&auto=format&fit=crop');">
+                    <div class="overlay-cartao"></div>
+                    <div class="cartao-conteudo-interno">
+                        <div class="cartao-imagem-interna">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80"
+                                alt="Rosto estilizado digitalmente por hologramas.">
+                        </div>
+                        <div>
+                            <span class="tag-mito">MITO</span>
+                            <h3>Deepfakes</h3>
+                            <p>"Vídeos falsos gerados por IA são perfeitos e impossíveis de detectar."</p>
+                        </div>
+                    </div>
+                    <span class="dica-virar" aria-hidden="true">Gire o cartão ↻</span>
+                </div>
+                <!-- Verso -->
+                <div class="cartao-verso"
+                    style="background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80');">
+                    <div class="overlay-cartao"></div>
+                    <div class="cartao-conteudo-interno">
+                        <div class="cartao-imagem-interna">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=400&q=80"
+                                alt="Tela de computador exibindo códigos de segurança e análise.">
+                        </div>
+                        <div>
+                            <span class="tag-verdade">VERDADE</span>
+                            <h3>A Realidade</h3>
+                            <p>Softwares e especialistas conseguem identificar falhas sutis na iluminação e áudio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
